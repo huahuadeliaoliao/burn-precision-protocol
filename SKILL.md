@@ -1,6 +1,15 @@
 ---
 name: burn-precision-protocol
-description: Recommends numerical precision protocols (dtype plans) for running pretrained models on Burn (burn-wgpu/cuda/cpu). Use when a task involves questions like "which dtype/precision should this model use on burn", "f16 or bf16", "how to design the precision plan", "inference NaN/overflow", or "parity against a PyTorch reference". Input: model + target backend; output: a per-module storage/compute/accumulation dtype recommendation with performance and memory expectations. If the model's numeric range is unknown, prescribe probing first — never guess. Every recommendation must be derived from measured numeric ranges and verified backend capability, not from model-family priors.
+description: >-
+  Recommends numerical precision protocols (dtype plans) for running pretrained
+  models on Burn (burn-wgpu/cuda/cpu). Use when a task involves questions like
+  "which dtype/precision should this model use on burn", "f16 or bf16", "how to
+  design the precision plan", "inference NaN/overflow", or "parity against a
+  PyTorch reference". Input: model + target backend; output: a per-module
+  storage/compute/accumulation dtype recommendation with performance and memory
+  expectations. If the model's numeric range is unknown, prescribe probing
+  first — never guess. Every recommendation must be derived from measured
+  numeric ranges and verified backend capability, not from model-family priors.
 ---
 
 # Burn Precision Protocol Advisor
